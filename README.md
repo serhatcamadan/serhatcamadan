@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on **Front-end Projects**
 
-- 🌱 I’m currently learning **Next.js**
+- 🌱 I’m currently learning **Typescript**
 
 - 👨‍💻 All of my projects are available at [https://serhatcamadan.github.io/portfolio-website/](https://serhatcamadan.github.io/portfolio-website/)
 
