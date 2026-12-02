@@ -3,10 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=serhatcamadan&label=Profile%20views&color=0e75b6&style=flat" alt="serhatcamadan" /> </p>
 
-- 🚀 **Frontend Developer Intern at Perapole**, building customer-facing features for a B2B web platform with React, Next.js, and TypeScript
+- 🚀 I build **LLM systems whose outputs can be verified**: RAG pipelines, fine-tuned local models, evidence gates and pre-registered evaluations
+- 🔎 Built **TEYİT**, an evidence-checked Q&A system over Turkish public company disclosures
+- 🛡️ Built **Kalkan**, a privacy-first Turkish scam-message analyzer with a LoRA fine-tuned Qwen model running fully on CPU
 - 🛒 Built **[SupplyHub](https://supplyhub-ashen.vercel.app/)**, a full-stack B2B wholesale marketplace (Next.js, NestJS, PostgreSQL, WebSocket): [frontend](https://github.com/serhatcamadan/supplyhub) · [API](https://github.com/serhatcamadan/supplyhub-api)
-- 🤖 Completed the **AI Engineer Core Track** (LLM engineering, RAG, QLoRA fine-tuning, multi-agent systems)
-- 🌱 Currently exploring **state management (Zustand, Context API)**, **accessible UI with Radix UI / shadcn/ui**, and **building LLM apps with RAG**
+- 💼 Previously **Frontend Developer Intern at Perapole** (React, Next.js, TypeScript)
 - 👨‍💻 More of my work is at [https://serhatcamadan.github.io/portfolio-website/](https://serhatcamadan.github.io/portfolio-website/)
 - 🎓 B.Sc. in Computer Engineering, Alanya Alaaddin Keykubat University (2026)
 - 📫 How to reach me **serhatcamadan@gmail.com**
